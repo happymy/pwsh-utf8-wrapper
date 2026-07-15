@@ -1,6 +1,6 @@
 # pwsh-utf8-wrapper
 
-> **临时修复** — 等 opencode 官方在 shell 模式中主动设 UTF-8 代码页后即可废弃。
+> **临时修复** — opencode 官方有 [PR #31985](https://github.com/anomalyco/opencode/pull/31985) 尝试修复，但提交 `34cfa8601` 仅停留在 `v2-shell-utf8` 分支，**未合入 `dev`/`v2` 主线，也未在任何发布版本中生效**。在官方正式发版前此包装器不可废弃。
 
 ## 问题
 
